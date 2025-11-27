@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Presentation Quiz</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Quiz : Trouvez votre chemin vers la réussite (Job Hunting)</h1>
+      <p class="subtitle">Testez vos connaissances sur la présentation — modifiez les questions dans <code>js/script.js</code>.</p>
+      <p class="subtitle" style="margin-top:.5rem"><a href="Presentation - Job Hunting Your Path to Success.pdf" target="_blank">Voir la présentation</a></p>
+    </header>
+
+    <section id="quiz" class="card">
+      <div id="question-area">
+        <div class="progress">Question <span id="qIndex">1</span>/<span id="qTotal">1</span></div>
+        <h2 id="question"></h2>
+        <ul id="answers" class="answers"></ul>
+      </div>
+
+      <div class="controls">
+        <button id="nextBtn" class="btn primary" disabled>Suivant</button>
+        <button id="restartBtn" class="btn" hidden>Recommencer</button>
+      </div>
+
+      <div id="result" class="result" hidden></div>
+    </section>
+
+    <aside class="help">
+      <h3>Édition</h3>
+      <p>Pour personnaliser le quiz, ouvrez <code>js/script.js</code> et modifiez le tableau <code>questions</code>. Chaque question doit inclure le champ <code>text</code>, les <code>choices</code> et l'index <code>correct</code>.</p>
+    </aside>
+
+    <footer>
+      <small>Créé avec ❤️ — modifiez-le pour qu'il corresponde à votre présentation.</small>
+    </footer>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
